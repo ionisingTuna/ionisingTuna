@@ -4,6 +4,8 @@ Berlin full-stack engineer. Founder of [Zero Fluency](https://zerofluency.com). 
 
 [Portfolio](https://mannion.dev) · [LinkedIn](https://www.linkedin.com/in/ionisingtuna) · [bren@mannion.dev](mailto:bren@mannion.dev) · [Codewars](https://www.codewars.com/users/ionisingtuna) · [Music on SoundCloud](https://soundcloud.com/ionisingtuna)
 
+[![GitArena Stats](https://gitarena.dev/api/badge/ionisingTuna?timeframe=month&theme=light&color=orange)](https://gitarena.dev/u/ionisingTuna)
+
 ## Selected projects
 
 - **[Zero Fluency](https://zerofluency.com)** · Language-learning app for German, French, Spanish and Irish. Frequency-ranked words, spaced repetition and short stories. I founded it and run product, growth and retention solo. *React, TypeScript, Supabase*
