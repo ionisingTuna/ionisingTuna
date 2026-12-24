@@ -1,31 +1,31 @@
-# Bren Mannion · ionisingTuna
+# Bren Mannion
 
-Berlin full-stack engineer. Founder of [Zero Fluency](https://zerofluency.com). React, TypeScript, Python and Supabase. Open to Berlin and remote roles. Pronouns: they/them.
+I'm a full-stack software engineer in Berlin (they/them). I built and run [Zero Fluency](https://zerofluency.com/), a vocabulary app for learning German, French, Spanish and Irish. I work mostly with React, TypeScript and Python, and I'm open to frontend and full-stack roles in Berlin or remotely.
 
-[Portfolio](https://mannion.dev) · [LinkedIn](https://www.linkedin.com/in/ionisingtuna) · [bren@mannion.dev](mailto:bren@mannion.dev) · [Codewars](https://www.codewars.com/users/ionisingtuna) · [Music on SoundCloud](https://soundcloud.com/ionisingtuna)
-
-[![GitArena Stats](https://gitarena.dev/api/badge/ionisingTuna?timeframe=month&theme=light&color=orange)](https://gitarena.dev/u/ionisingTuna)
+[Portfolio](https://mannion.dev) · [LinkedIn](https://www.linkedin.com/in/ionisingtuna) · [Email](mailto:bren@mannion.dev)
 
 ## Selected projects
 
-- **[Zero Fluency](https://zerofluency.com)** · Language-learning app for German, French, Spanish and Irish. Frequency-ranked words, spaced repetition and short stories. I founded it and run product, growth and retention solo. *React, TypeScript, Supabase*
-- **[Späti Way](https://spaeti-way.bman3210.workers.dev)** · Pocket compass to the nearest Berlin Späti. Works offline, with no account and no tracking. *TypeScript, OpenStreetMap*
-- **[The Wind Keeps Score](https://wind.mannion.dev/)** · Browser wilderness survival game with solo and deathmatch modes, desktop and mobile controls. *TypeScript, canvas*
-- **[Jobs Of Now](https://jobsofnow.space)** · Local-first job search workspace over public job feeds, with match scoring and an application tracker that stays on your device. *TypeScript*
+### Apps
+
+- **[Zero Fluency](https://zerofluency.com/)**: Learn common words first, review them with spaced repetition, and read short stories.
+- **[Jobs Of Now](https://jobsofnow.space)**: Search public job listings and track applications in your browser without an account.
+- **[Soup Notes](https://soup-notes.bman3210.workers.dev/)**: Keep notes and to-dos in one offline-first list, one line at a time. [Source](https://github.com/ionisingTuna/Soup-Notes)
+- **[Späti Way](https://spaeti-way.bman3210.workers.dev)**: A pocket compass for Berlin corner shops, with an offline OpenStreetMap pack. [Source](https://github.com/ionisingTuna/spaeti-way)
+
+### Code and games
+
+- **[Lane Ledger](https://github.com/ionisingTuna/lane-ledger)**: A Go and PostgreSQL booking API. Its demo sends two reservations for the same lane at the same time to show how the database prevents double bookings.
+- **[The Wind Keeps Score](https://wind.mannion.dev/)**: A browser survival game with solo play and deathmatch.
+- **[Geofare](https://geofare.lovable.app/)**: A single-player strategy game where you gather resources, build a base and command units in real time. [Source](https://github.com/ionisingTuna/geo-warfare-command)
+- **[Pong in Rust](https://github.com/ionisingTuna/pong-cli-rust)**: Two-player Pong for the terminal. [Play the browser edition](https://ionisingtuna.github.io/pong-cli-rust/)
 
 ## Experience
 
-- **Zero Fluency · Founder and full-stack engineer, Berlin.** I run the live product, growth and retention, plus automated checks and production monitoring.
-- **Woodcutter · Team lead, Berlin, Oct 2024 to Apr 2026.** I led shifts and onboarded and mentored coaches at a Berlin axe-throwing venue.
-- **Alternative Dublin · Web and automation developer, 2024.** I built client sites and booking and CRM automation with Python and Google Apps Script.
-- **Klas Telecom · Software engineer, Dublin.** I led the React redesign of a network-provisioning interface, built internal REST APIs and automated pre-release checks with Python and Ansible.
+- **Klas Telecom**: Led a React redesign of a network provisioning interface, built internal REST APIs and automated release checks with Python and Ansible.
+- **Alternative Dublin**: Built client websites and automated booking and CRM tasks.
+- **Woodcutter**: Led shifts and trained coaches at a Berlin axe-throwing venue.
 
-## Currently
+[Codewars](https://www.codewars.com/users/ionisingtuna) · [Music on SoundCloud](https://soundcloud.com/ionisingtuna)
 
-Open to full-stack roles in Berlin or remotely. Also frontend, forward-deployed engineering, data and platforms, DevOps, and AI and automation roles. Contact: [bren@mannion.dev](mailto:bren@mannion.dev) · Portfolio: [mannion.dev](https://mannion.dev)
-
-## Skills
-
-- **Frontend:** React, TypeScript, interface design and keyboard accessibility
-- **Backend and data:** Python, Node.js, REST APIs, PostgreSQL and Supabase
-- **Testing and delivery:** Vitest, Testing Library, GitHub Actions, Docker and Linux
+[![GitArena activity for ionisingTuna](https://gitarena.dev/api/badge/ionisingTuna?timeframe=month&theme=light&color=orange)](https://gitarena.dev/u/ionisingTuna)
