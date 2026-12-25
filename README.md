@@ -2,30 +2,26 @@
 
 I'm a full-stack software engineer in Berlin (they/them). I built and run [Zero Fluency](https://zerofluency.com/), a vocabulary app for learning German, French, Spanish and Irish. I work mostly with React, TypeScript and Python, and I'm open to frontend and full-stack roles in Berlin or remotely.
 
-[Portfolio](https://mannion.dev) · [LinkedIn](https://www.linkedin.com/in/ionisingtuna) · [Email](mailto:bren@mannion.dev)
+[Portfolio](https://mannion.dev/) · [LinkedIn](https://www.linkedin.com/in/ionisingtuna) · [Email](mailto:bren@mannion.dev)
 
-## Selected projects
+## Start here
 
-### Apps
+- **[Soup Notes](https://github.com/ionisingTuna/Soup-Notes)** · React, TypeScript, Vite. An offline-first notes app with one line per note or to-do.
+- **[Lane Ledger](https://github.com/ionisingTuna/lane-ledger)** · Go, PostgreSQL, Docker. Run two competing reservations and see how a database constraint prevents double bookings.
+- **[Keyboard Sort](https://github.com/ionisingTuna/keyboard-sort)** · React, TypeScript, Playwright. Try reordering without a mouse, then see how the tests check focus and announcements.
+- **[Red Island, Skerries](https://github.com/ionisingTuna/red-island-skerries)** · JavaScript, Three.js, Vite. Take a 3D walk around the Irish coast in the browser.
 
-- **[Zero Fluency](https://zerofluency.com/)**: Learn common words first, review them with spaced repetition, and read short stories.
-- **[Jobs Of Now](https://jobsofnow.space)**: Search public job listings and track applications in your browser without an account.
-- **[Soup Notes](https://soup-notes.bman3210.workers.dev/)**: Keep notes and to-dos in one offline-first list, one line at a time. [Source](https://github.com/ionisingTuna/Soup-Notes)
-- **[Späti Way](https://spaeti-way.bman3210.workers.dev)**: A pocket compass for Berlin corner shops, with an offline OpenStreetMap pack. [Source](https://github.com/ionisingTuna/spaeti-way)
+## More projects
 
-### Code and games
-
-- **[Lane Ledger](https://github.com/ionisingTuna/lane-ledger)**: A Go and PostgreSQL booking API. Its demo sends two reservations for the same lane at the same time to show how the database prevents double bookings.
-- **[The Wind Keeps Score](https://wind.mannion.dev/)**: A browser survival game with solo play and deathmatch.
-- **[Geofare](https://geofare.lovable.app/)**: A single-player strategy game where you gather resources, build a base and command units in real time. [Source](https://github.com/ionisingTuna/geo-warfare-command)
-- **[Pong in Rust](https://github.com/ionisingTuna/pong-cli-rust)**: Two-player Pong for the terminal. [Play the browser edition](https://ionisingtuna.github.io/pong-cli-rust/)
+- **[Zero Fluency](https://zerofluency.com/)** · React, TypeScript, TanStack Start. Learn high-frequency words, review them with spaced repetition and read short stories.
+- **[Axe Lane Command Center](https://github.com/ionisingTuna/axe-lane-command-center)** · React, TypeScript, Tailwind CSS. A floor dashboard for axe-throwing venues showing who is up next and when sessions end.
+- **[TypeNado](https://github.com/ionisingTuna/typenado)** · React, TypeScript, Recharts. A 60-second typing test with live accuracy and speed.
+- **[Pong in Rust](https://github.com/ionisingTuna/pong-cli-rust)** · Rust. Two players, one terminal.
 
 ## Experience
 
-- **Klas Telecom**: Led a React redesign of a network provisioning interface, built internal REST APIs and automated release checks with Python and Ansible.
-- **Alternative Dublin**: Built client websites and automated booking and CRM tasks.
-- **Woodcutter**: Led shifts and trained coaches at a Berlin axe-throwing venue.
+- **Klas Telecom:** Led a React redesign of a network provisioning interface, built internal REST APIs and automated release checks with Python and Ansible.
+- **Alternative Dublin:** Built client websites and automated booking and CRM tasks.
+- **Woodcutter:** Led shifts and trained coaches at a Berlin axe-throwing venue.
 
 [Codewars](https://www.codewars.com/users/ionisingtuna) · [Music on SoundCloud](https://soundcloud.com/ionisingtuna)
-
-[![GitArena activity for ionisingTuna](https://gitarena.dev/api/badge/ionisingTuna?timeframe=month&theme=light&color=orange)](https://gitarena.dev/u/ionisingTuna)
